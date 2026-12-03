@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "query_count": 150,
+  "queries_by_set": {
+    "original": 3,
+    "document_coverage": 120,
+    "challenge": 17,
+    "unanswerable": 10
+  },
+  "queries_by_answerability": {
+    "answerable": 139,
+    "needs_clarification": 1,
+    "unanswerable": 10
+  },
+  "queries_by_language": {
+    "hi": 150
+  },
+  "queries_by_category": {
+    "description": 1,
+    "list": 21,
+    "shopping": 1,
+    "explanation": 19,
+    "multi_fact": 21,
+    "comparison": 12,
+    "travel_planning": 12,
+    "historical": 18,
+    "numerical": 9,
+    "factoid": 6,
+    "temporal": 3,
+    "multi_document_synthesis": 5,
+    "multi_document_comparison": 5,
+    "multi_document_reasoning": 1,
+    "entity_disambiguation": 1,
+    "source_conflict": 3,
+    "file_boundary_synthesis": 1,
+    "ambiguous_query": 1,
+    "current_information": 5,
+    "live_availability": 1,
+    "missing_detail": 2,
+    "outside_corpus": 1,
+    "unsupported_premise": 1
+  },
+  "tourism_documents_covered": 60,
+  "new_queries_per_document": 2,
+  "evidence_spans_verified_against_source": 178,
+  "original_sample_bytes_preserved_as_prefix": true,
+  "all_source_hashes_match_manifest": true,
+  "checks_are_structural_and_provenance_only": true,
+  "independent_human_semantic_review": "pending",
+  "rag_implemented_or_evaluated": false
+}

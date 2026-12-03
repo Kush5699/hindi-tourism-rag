@@ -1,0 +1,609 @@
+{
+  "dataset": "TOURISM_Hindi_Documents",
+  "document_count": 60,
+  "total_bytes": 618626,
+  "total_characters": 242170,
+  "total_physical_lines": 3022,
+  "documents": [
+    {
+      "source_file": "mor-1-50-posn-name.txt",
+      "sha256": "a7199d23438f12f856d7811c9e9407891d3c9c48e1ad5950ed0e3a5c8e23127d",
+      "bytes": 10036,
+      "characters": 3900,
+      "physical_lines": 51,
+      "topics": "Sacred cities; Garh Mukteshwar fair",
+      "review_notes": "Abrupt shift from sacred cities to fair at line 37; undated November 13 claim must not be treated as current.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-51-100-posn-name.txt",
+      "sha256": "afceb6e2a64f2b32ea7f57dff3c01eb436b25a21e7aa85d571a2dad8a5243b68",
+      "bytes": 10071,
+      "characters": 3941,
+      "physical_lines": 50,
+      "topics": "Garh Mukteshwar rituals, temples and travel; Hastinapur introduction",
+      "review_notes": "Continues previous file; last two lines introduce Hastinapur. Opening times and distances are historical corpus claims.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-101-150-posn-name.txt",
+      "sha256": "a1d56362f8f4b16be656c0ffc8ddc7d78973aeaaedb6e11d89fe1f365fdd3a93",
+      "bytes": 10385,
+      "characters": 4041,
+      "physical_lines": 51,
+      "topics": "Hastinapur Jain heritage and access; Tijara temple",
+      "review_notes": "Topic changes to Tijara at line 38; religious traditions should be attributed as traditions.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-151-200-posn-name.txt",
+      "sha256": "68d0faaa81186f90357e7acc0f3ae92f307e7aa30518e9c645ca480e7fb70db8",
+      "bytes": 8880,
+      "characters": 3452,
+      "physical_lines": 49,
+      "topics": "Tijara facilities; Kanger Valley and Tirathgarh waterfall",
+      "review_notes": "Unrelated Goa sentences are inserted at lines 4 and 11; Tijara changes to Bastar at line 30. Do not let overlap attach Goa facts to Tijara.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-201-250-posn-name.txt",
+      "sha256": "ac09ad72878e412a740a6ac96188e8a850ea9c9ad5fea9631bbe06300beb9e01",
+      "bytes": 9347,
+      "characters": 3629,
+      "physical_lines": 50,
+      "topics": "Kotamsar, Kailash and Dandak caves; Keshkal; Barsur temples",
+      "review_notes": "Contains scientific and superlative claims that should be attributed to the text. Multiple Bastar subtopics.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-251-300-posn-name.txt",
+      "sha256": "ad69f8526791cf8fde6ccc7b1df6989d5b71975a3c7fb8f64180ebf5bcb9698a",
+      "bytes": 9425,
+      "characters": 3677,
+      "physical_lines": 50,
+      "topics": "Narayanpal continuation; Dantewada; Bailadila; K.K. railway; Chitrakot",
+      "review_notes": "Continues Narayanpal temple; unnamed lake near file end continues next file. Railway and industrial figures are dated source claims.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-301-350-posn-name.txt",
+      "sha256": "3ca36faf1494921f53a52497a79e302a8c83ce368eaf40bb5760ba7119e377b9",
+      "bytes": 9798,
+      "characters": 3858,
+      "physical_lines": 50,
+      "topics": "Bastar temples; Kerala overview; Daman and Diu beaches and heritage",
+      "review_notes": "Several topic shifts at lines 8 and 16; administrative status and tourist facilities are historical statements.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-351-400-posn-name.txt",
+      "sha256": "6dca5403898bbed0ebd8a96bb6e003287635466a08338c62662e5153fb03006c",
+      "bytes": 10599,
+      "characters": 4109,
+      "physical_lines": 50,
+      "topics": "Daman/Diu travel; Mewar temple history; Kalika Mata and Kumbhshyam",
+      "review_notes": "Daman/Diu material continues previous file until line 11; temple study begins at line 12.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-401-450-posn-name.txt",
+      "sha256": "94df9d354e06682cb09e43a3a905f35a6b5f7cd75388725eeaaa905f08bf77a5",
+      "bytes": 11051,
+      "characters": 4313,
+      "physical_lines": 50,
+      "topics": "Kumbhshyam continuation; Samadhishwar historical debate; Kalyanpur and Ahar",
+      "review_notes": "Starts mid-topic; Samadhishwar attribution is explicitly disputed and must not become a certain single-builder answer.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-451-500-posn-name.txt",
+      "sha256": "3a845f2cd99c3a131ff903d18c2c3da133cfa37f859ed1d1a73a6aec3caacaf5",
+      "bytes": 11390,
+      "characters": 4440,
+      "physical_lines": 51,
+      "topics": "Unwas, Jagat, Nagda and Tus temples; Kerala formation and geography",
+      "review_notes": "Mewar temple discussion changes to Kerala at line 31. No single-topic file assumption is valid.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-501-550-posn-name.txt",
+      "sha256": "95c5a4670e9c402e0354f53f73c9841694e6aa263fc5d2feda274a58fc06943a",
+      "bytes": 9368,
+      "characters": 3722,
+      "physical_lines": 50,
+      "topics": "Kerala etymology and settlement history; Chinnar; unnamed national park",
+      "review_notes": "Unnamed park at lines 45-50 lacks reliable explicit entity anchor; do not automatically label it Eravikulam. Dated squirrel population estimate.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-551-600-posn-name.txt",
+      "sha256": "de8152c861eb66b43982af63f6ac6f911f76129f82941cc6d0957aa10bc42c74",
+      "bytes": 9512,
+      "characters": 3732,
+      "physical_lines": 50,
+      "topics": "Gavi; Echo Point; Marayur; Mattupetty dairy; Munnar",
+      "review_notes": "Isolated Goa bus-tour sentence at line 30; opening line continues unnamed park from prior file. Avoid unsupported identity inference.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-601-650-posn-name.txt",
+      "sha256": "2375841bdcc7e8e7afe82dc0a16d24e3961c80ad7ad9eeb09ce98d7056c6dc16",
+      "bytes": 9256,
+      "characters": 3628,
+      "physical_lines": 49,
+      "topics": "Munnar Neelakurinji and tea museum; Idukki hill destinations",
+      "review_notes": "References 2006 as past and 2018 as future: clear dated content. Do not predict current flowering or transport schedules from it.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-651-700-posn-name.txt",
+      "sha256": "a42996fbd65adb36a88a8e221535bf92bc584594c4cf5b6c34ce83f532081e11",
+      "bytes": 10072,
+      "characters": 3918,
+      "physical_lines": 50,
+      "topics": "Thattekkadu and Idukki sanctuaries; Ayurveda; Periyar; hill destinations",
+      "review_notes": "Periyar animals must be taken from lines 30-34, not confused with Idukki animals at lines 8-15. Kilimanoor travel lines 48-49 interrupt Peermala passage.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-701-750-posn-name.txt",
+      "sha256": "75e412145ba8c8f2d422c5a328a559ac4c3db2efaf6a37c77a47d52ee6d47165",
+      "bytes": 9669,
+      "characters": 3809,
+      "physical_lines": 50,
+      "topics": "Peermala access; Vagamon; Vattavada; Aralam; Kavvayi; Madayippara",
+      "review_notes": "Many distinct places; source uses inconsistent spellings Aralam/Aaralam. Preserve alias mapping and distinguish from other sanctuaries.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-751-800-posn-name.txt",
+      "sha256": "d005e0ec4a2949139926600882b48aeea118196b3b78b76d53cc7a654016b6b0",
+      "bytes": 10152,
+      "characters": 3966,
+      "physical_lines": 50,
+      "topics": "Madayippara continuation; Kalagramam; Muzhappilangad beach; St Angelo; Thalassery",
+      "review_notes": "Continues and ends mid-topic. Historical fort dates are source claims, not independently corrected facts.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-801-850-posn-name.txt",
+      "sha256": "e1c0430f5121f60af6eaad9420e0af591741e72a13ea70ca8282f1f4f206ac29",
+      "bytes": 9705,
+      "characters": 3801,
+      "physical_lines": 51,
+      "topics": "Thalassery culture; Thodikkulam; Muthappan temple; Valapattanam",
+      "review_notes": "Unrelated North Goa sentence at line 15; culture and commerce subtopics need separate chunks.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-851-900-posn-name.txt",
+      "sha256": "254d43ed554af6a3c808ebf34e7ee8e1aca02827d8074c250fb6beb2592c18e2",
+      "bytes": 9248,
+      "characters": 3634,
+      "physical_lines": 51,
+      "topics": "Bekkal facilities; Chandragiri; Chittari; Kappil; Padanna Oyster Opera; Agastyarkoodam",
+      "review_notes": "One-rupee entrance price and planned park are dated. Last line starts Agastyarkoodam, continued next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-901-950-posn-name.txt",
+      "sha256": "7612d5baf9462d957406278a212262ec23509ef72c0bf69f1ae1d4e64dc259c9",
+      "bytes": 9857,
+      "characters": 3837,
+      "physical_lines": 50,
+      "topics": "Agastyarkoodam access; Anchuthengu; Akkulam; martial arts; Utharam Kayam",
+      "review_notes": "Trekking permissions and former gender restriction are dated source material; this is not current legal/travel advice.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-951-1000-posn-name.txt",
+      "sha256": "7d0d59c2750ee7c2347afa2950928b40b96e974348e34a2768c6e7bcc2944851",
+      "bytes": 9758,
+      "characters": 3780,
+      "physical_lines": 50,
+      "topics": "Kallar and Meenmutty; Kappukadu; Kalkkayam; Kilimanoor and Ravi Varma",
+      "review_notes": "One-hundred-rupee elephant ride claim is historical; Kilimanoor access facts are scattered in another file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1001-1050-posn-name.txt",
+      "sha256": "9c6feb968509901d155c00180b00e765a2089019f9a6869cb65ea90689b609aa",
+      "bytes": 10176,
+      "characters": 4018,
+      "physical_lines": 50,
+      "topics": "Shimla history, Mall, Jakhu, museums, Chail, Kufri, Naldehra",
+      "review_notes": "Text calls Shimla a winter capital while discussing escape from summer; museum/Chadwick distances appear suspect. Attribute corpus facts and flag for review.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1051-1100-posn-name.txt",
+      "sha256": "b4a45fba962bef308dcf94490c743430bdcf78c798cfa3217c681a21369c42ba",
+      "bytes": 8788,
+      "characters": 3442,
+      "physical_lines": 50,
+      "topics": "Dalhousie; warm/cool roads; Kalatop; Khajjiar",
+      "review_notes": "First line is Shimla season continuation; some Dalhousie viewpoints lack names.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1101-1150-posn-name.txt",
+      "sha256": "576dc9c560a664bb11d4dd1ad5f4180b29558a35f94fbe3dc7da3ad18ed5b162",
+      "bytes": 9894,
+      "characters": 3864,
+      "physical_lines": 50,
+      "topics": "Chamba; Dharamshala and McLeodganj; Kangra; Kullu introduction",
+      "review_notes": "Starts with hotel details continuing Khajjiar. Kullu begins line 45 and continues next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1151-1200-posn-name.txt",
+      "sha256": "4d7a36265c223dd9817e72368c0081933a422ae11a43e9b5bdda1bf1abd34514",
+      "bytes": 9822,
+      "characters": 3840,
+      "physical_lines": 50,
+      "topics": "Kullu valleys; Naggar; Manali; Rohtang; Kinnaur introduction",
+      "review_notes": "Kinnaur begins line 45. Travel seasons and claims about visitor demographics should be treated as dated generalizations.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1201-1250-posn-name.txt",
+      "sha256": "4f32b82d07aa91d6026aae42716efe61a9629a7db244c92a3e0cf2e03215dfd8",
+      "bytes": 8499,
+      "characters": 3345,
+      "physical_lines": 50,
+      "topics": "Kinnaur markets and seasons; Lahaul-Spiti headquarters and rivers",
+      "review_notes": "Contains dated social terminology and an ambiguous Baspa Valley reference. Original market sample is supported mainly by lines 19 and 26-33.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1251-1300-posn-name.txt",
+      "sha256": "8662bd994b629af63c66e24d8c33159e4b038cc63f4c73c08fd1db32d46f1957",
+      "bytes": 9447,
+      "characters": 3725,
+      "physical_lines": 50,
+      "topics": "Keylong trade; Chandratal; Kaza; Tabo; Jammu and nearby lakes/caves",
+      "review_notes": "Keylong is called a trading centre then uninhabited; likely entity contamination. Gonpa/Jammu wording and 150-kilometre cave length also need review. Avoid resolving these silently.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1301-1350-posn-name.txt",
+      "sha256": "000f73485a30af7ea493cbb5fcc9ae7e890a253f4c788b9570778db0142d306a",
+      "bytes": 9705,
+      "characters": 3787,
+      "physical_lines": 50,
+      "topics": "Jammu sites; Patnitop and Sanasar; Srinagar and Dal Lake",
+      "review_notes": "Starts mid Shivkhori description; Jammu changes to Srinagar at line 27. Distinguish shikara rides from houseboat accommodation.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1351-1400-posn-name.txt",
+      "sha256": "ae57f2e3714cc5be2ebd0129be034735896fd1ab0d311c68b0cd00267d628eef",
+      "bytes": 9649,
+      "characters": 3803,
+      "physical_lines": 50,
+      "topics": "Wular; Mughal gardens; Gulmarg; Pahalgam; Ladakh and Leh",
+      "review_notes": "Population and administrative references are dated. Saspol cave introduction continues next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1401-1450-posn-name.txt",
+      "sha256": "d3d71a512a4335514d2e21dc1bf9fe839f37e66ec52745402d163c6edf338a39",
+      "bytes": 9408,
+      "characters": 3686,
+      "physical_lines": 50,
+      "topics": "Ladakh culture and travel; Chandigarh gardens and architecture; Amritsar intro",
+      "review_notes": "Contains categorical travel advice concerning children; do not present as medical guidance. Gardens, museums and lake statistics are dated source claims.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1451-1500-posn-name.txt",
+      "sha256": "37e9eb65bb75aa7cc2f940a1b2809c64fc28647cae6b961f3fe76f0f81d0421b",
+      "bytes": 10244,
+      "characters": 4014,
+      "physical_lines": 50,
+      "topics": "Amritsar Golden Temple, Wagah, Jallianwala Bagh, cuisine; Agra introduction",
+      "review_notes": "Ceremony description, casualties, airline names and travel availability need source attribution; Agra begins at line 44.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1501-1550-posn-name.txt",
+      "sha256": "efd5f82b3fa59dcbce2782673434eef44f95091d98a5189d6cc1222e8b016cad",
+      "bytes": 10309,
+      "characters": 4017,
+      "physical_lines": 51,
+      "topics": "Agra Taj Mahal, fort, Sikandra, tombs and churches; Fatehpur Sikri intro",
+      "review_notes": "Builder attributions should be framed as corpus claims. Topic continues across both file boundaries.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1551-1600-posn-name.txt",
+      "sha256": "84ba436cf2d0e1250307406e86780821a2d23e9ad68d38c57fc1c9cd6a661046",
+      "bytes": 10383,
+      "characters": 4097,
+      "physical_lines": 50,
+      "topics": "Fatehpur Sikri palaces; Lucknow history and Imambaras",
+      "review_notes": "Begins mid-Fatehpur Sikri narrative. Several dates/dimensions are unverified source claims.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1601-1650-posn-name.txt",
+      "sha256": "6b3b7f32d5703228190ebd671a5a3529d88d5f124b26d2a453ef2d570e2da249",
+      "bytes": 9716,
+      "characters": 3792,
+      "physical_lines": 50,
+      "topics": "Lucknow Rumi Darwaza, Residency; Allahabad fort, museum and Sangam",
+      "review_notes": "Rumi Darwaza builder is in prior file. Some source names/attributions appear corrupted; keep provenance.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1651-1700-posn-name.txt",
+      "sha256": "900281ee010bc068318382ec9608a98783aede6a070bb3d78f40a965e5021413",
+      "bytes": 10019,
+      "characters": 3931,
+      "physical_lines": 50,
+      "topics": "Varanasi, Sarnath and Bharat Mata temple; Jhansi fort and Rani Mahal",
+      "review_notes": "Contains suspect dates and superlatives; do not silently substitute external historical facts.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1701-1750-posn-name.txt",
+      "sha256": "9dca3ec7fcd54f24c77985c2e11c24f5a9dd6c1b58025efb8706b10f868ef868",
+      "bytes": 10784,
+      "characters": 4208,
+      "physical_lines": 50,
+      "topics": "Patna historical names, museums, library and shopping; Vaishali",
+      "review_notes": "National-emblem discussion appears to conflate pillars; annotation should not imply independent historical verification.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1751-1800-posn-name.txt",
+      "sha256": "2edcd33a33bf041daabf0b9f3d8302876da367d47a7d7f63437da9f40ae86a3b",
+      "bytes": 10952,
+      "characters": 4322,
+      "physical_lines": 50,
+      "topics": "Nalanda; Bareila/Kaawar bird sites; Valmiki park; Ranchi introduction",
+      "review_notes": "Bird counts, tiger-project dates and transport descriptions are historical. Hundru continues next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1801-1850-posn-name.txt",
+      "sha256": "caf8d48b03063e615982551b34cd24cedb74bcc555981a2368a14ca07453444d",
+      "bytes": 9355,
+      "characters": 3671,
+      "physical_lines": 50,
+      "topics": "Ranchi waterfalls and gardens; Chaubatia and Ranikhet; Kausani",
+      "review_notes": "Unusual waterfall dimensions are corpus claims. Topic shifts to Kumaon at line 22.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1851-1900-posn-name.txt",
+      "sha256": "0a820a0a80cb594b061d9a5568a267d72212ad5d49c0fbbdbf7391ca3a6dcea6",
+      "bytes": 10521,
+      "characters": 4113,
+      "physical_lines": 50,
+      "topics": "Kausani surroundings; Pindari/Kafni trekking; Amer heritage",
+      "review_notes": "Trek logistics are corpus-era information. Amer starts line 26; temple sentence is exactly repeated at 35/37.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1901-1950-posn-name.txt",
+      "sha256": "f2515631a3f87f89fc31fc10432a6e00586af78cfdf61703fbd856b26566fd76",
+      "bytes": 10612,
+      "characters": 4204,
+      "physical_lines": 52,
+      "topics": "Amer continuation; Amarkantak rivers and waterfalls; Gangotri/Mukhba traditions",
+      "review_notes": "Amarkantak percentages do not sum to 100; pollution and mining descriptions are time-dependent. Isolated headings complicate sentence counts.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-1951-2000-posn-name.txt",
+      "sha256": "93095136a8aefbda51ff9a5f188519b5ee8566e3b8a96fbdac7aa6a209ef77de",
+      "bytes": 9224,
+      "characters": 3654,
+      "physical_lines": 50,
+      "topics": "Gangotri; Har Ki Dun route; tourism industry; Delhi monuments",
+      "review_notes": "Opening hours, macroeconomic numbers and memorial descriptions are dated; no present-day claims should be inferred.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2001-2050-posn-name.txt",
+      "sha256": "704b872a079f820598a7afefc4029987e961f6c2ae6b81af131fa3e45b1fe4c3",
+      "bytes": 13970,
+      "characters": 5438,
+      "physical_lines": 50,
+      "topics": "Munnar detailed travel, tea, Eravikulam, Chinnar, lake and dairy",
+      "review_notes": "Munnar elevation 1524 m differs from 1600 m in mor-551-600. Similar attraction spellings recur. Health-benefit claims are unverified.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2051-2100-posn-name.txt",
+      "sha256": "0262e9b2a76c023ee85d3a1acf95ffa69b58962f1243309e9354976889ffff36",
+      "bytes": 11441,
+      "characters": 4443,
+      "physical_lines": 50,
+      "topics": "Munnar season continuation; Puri names, pilgrimage, temple and food",
+      "review_notes": "Puri access traditions and superlatives are source claims; do not use old religious-entry claims as current rules.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2101-2150-posn-name.txt",
+      "sha256": "0a436a2116836631d43205f88564c9cf0c1436ff24e1908e66bd1bef4a02d856",
+      "bytes": 11950,
+      "characters": 4642,
+      "physical_lines": 50,
+      "topics": "Puri arts, shopping and travel; Orchha palaces and Ram Raja temple",
+      "review_notes": "Unclear transit references and conflicting palace chronology should be reviewed; do not make them current route guidance.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2151-2200-posn-name.txt",
+      "sha256": "d2a86320bf9856903ac9669343897e7f67e43a0fd293c609b69c32168c03be86",
+      "bytes": 11471,
+      "characters": 4461,
+      "physical_lines": 53,
+      "topics": "Orchha temples, gardens, memorials and access; Gwalior fort and Gujari Mahal",
+      "review_notes": "Railway distance is suspect; railway-city link must retain original text. Ends mid-Gujari Mahal.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2201-2250-posn-name.txt",
+      "sha256": "deb6fb33faf32be8136e1617bf54fc3827ed1d7f583aea3d0f339e00be4509dd",
+      "bytes": 12055,
+      "characters": 4673,
+      "physical_lines": 53,
+      "topics": "Gwalior museums, temples, Jai Vilas, Tansen; Ramrekha introduction",
+      "review_notes": "Gujari Mahal starts in prior file. Last four lines begin Jharkhand Ramrekha pilgrimage.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2251-2300-posn-name.txt",
+      "sha256": "7dbcab92d75e45277017c135335819142f595577e3c8072112b18824caf6ec60",
+      "bytes": 9755,
+      "characters": 3815,
+      "physical_lines": 50,
+      "topics": "Korambe Vasudev temple; Prayag pilgrimage legends and Kumbh cycle",
+      "review_notes": "Legends and astrology must be attributed. Includes explicit disagreement about fixed twelve-year festival intervals.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2301-2350-posn-name.txt",
+      "sha256": "1193285fc40df45390fc8e67e92b162646cb97a5dc2e95adf6a9b6f32737bd10",
+      "bytes": 10910,
+      "characters": 4258,
+      "physical_lines": 53,
+      "topics": "Bodh Gaya, Bodhi tree, Mahabodhi, access; Baidyanath/Pawapuri/Sitamarhi",
+      "review_notes": "Explicit 2006-07 anniversary anchors dated content. Implausible Deoghar distance and legend/tree-history distinctions require review.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2351-2400-posn-name.txt",
+      "sha256": "1f398597737bed32a7d38e0d5000d425049e303ce2d4e1a0998025067033f44b",
+      "bytes": 9646,
+      "characters": 3742,
+      "physical_lines": 50,
+      "topics": "Deoghar Baidyanath pilgrimage; Basukinath; Tarapith; Naulakha; Massanjore",
+      "review_notes": "Trikut hills are west at line 19 but east at 47. Rampurhat state claim conflicts with following file. Preserve ambiguity in report.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2401-2450-posn-name.txt",
+      "sha256": "6ea53dd9880fb726ff64d21e68344c782ae6d243ca5a602caf96ed811a971915",
+      "bytes": 10670,
+      "characters": 4206,
+      "physical_lines": 51,
+      "topics": "Deoghar continuation; Maluti temple village; Tapovan; Hazaribagh",
+      "review_notes": "Missing subject in first two lines; temple counts are dated. Hazaribagh continues next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2451-2500-posn-name.txt",
+      "sha256": "d262ff959900c271e53cba99bc98e1593926875e18e12264ee4ae20efed2c50a",
+      "bytes": 9059,
+      "characters": 3567,
+      "physical_lines": 51,
+      "topics": "Hazaribagh towers, caves, Konar dam, Surajkund, Isko, lake; Ramgarh intro",
+      "review_notes": "Hazaribagh continuation. Religious and health-related hot-spring claims should not be promoted as verified treatments.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2501-2550-posn-name.txt",
+      "sha256": "3d91ce3a6fdbf8892a8f57df86d37da6e695674e4907f7bc4550c6c4528cfa2c",
+      "bytes": 10785,
+      "characters": 4203,
+      "physical_lines": 51,
+      "topics": "Ramgarh; Rajrappa; Patratu; Giridih; Parasnath; Khandoli",
+      "review_notes": "Parasnath wording at line 27 is malformed but line 34 clarifies 20 of 24 Tirthankaras. Khandoli distance 8 km conflicts with 10 km later.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2551-2600-posn-name.txt",
+      "sha256": "3958fc4d2385e236514eb65b07dea6622016fb9795be55ce1421f4bcfe906cd1",
+      "bytes": 11261,
+      "characters": 4399,
+      "physical_lines": 50,
+      "topics": "Giridih continuation; Sahibganj fossils, Udhwa birds, Rajmahal; Dhanbad intro",
+      "review_notes": "Fossil park is a proposed project. Lake areas and only-sanctuary statements are source-era assertions.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2601-2650-posn-name.txt",
+      "sha256": "dc4b173f395d540043e316acf2b3dbcf2d2759b1d124843a222ce65dbb838673",
+      "bytes": 11229,
+      "characters": 4419,
+      "physical_lines": 50,
+      "topics": "Dhanbad Panchet; Bokaro steel and dams; Chatra Bhadrakali/Kuleshwari; caves",
+      "review_notes": "Several dam dimensions/capacities and dynasty dates need independent review. Sacred footprints have different religious attributions.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2651-2700-posn-name.txt",
+      "sha256": "de422bce45b06be90687145e43e769f632518c4b7f4dbb0033679272247ab245",
+      "bytes": 9857,
+      "characters": 3911,
+      "physical_lines": 50,
+      "topics": "Lawalong; Pakur Martello tower; Godda; Anjan and Mahamaya",
+      "review_notes": "Tower dimensions repeated at lines 6-7; casualty/legend claims need attribution. Tanginath begins at end.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2701-2750-posn-name.txt",
+      "sha256": "3e268683b3537aec678931a0eb9a5e034e4930d1a7f389e519af6d18ffc3b4c6",
+      "bytes": 9169,
+      "characters": 3601,
+      "physical_lines": 50,
+      "topics": "Palkot; Rajadera; Tanginath; Navratangarh; Netarhat; Lodh waterfall",
+      "review_notes": "Historical chronology is a source claim. Lodh waterfall spans file boundary.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2751-2800-posn-name.txt",
+      "sha256": "9622aafd5f0512333327c460c8dbd18c7f1111c60f9d1a3f9fb42715f29c4fca",
+      "bytes": 12375,
+      "characters": 4825,
+      "physical_lines": 53,
+      "topics": "Lodh continuation; Kanti; Khandoli/Jamshedpur adventure sports; Jammu temples",
+      "review_notes": "Khandoli distance differs from mor-2501-2550. Topic changes to Jammu at line 26; saint ages are legends.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2801-2850-posn-name.txt",
+      "sha256": "4207558f61abffb224aa69d8882950a54c6eab81cf65b90d4d9212b6cdb9df91",
+      "bytes": 12844,
+      "characters": 5038,
+      "physical_lines": 50,
+      "topics": "Jammu Amar Mahal, markets, access, temples and Ranbir canal",
+      "review_notes": "Old airline names, phone numbers and transport schedules are not reliable current travel data. Ranvireshwar dimensions differ from previous Jammu passage.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2851-2900-posn-name.txt",
+      "sha256": "6ca3a235ab52bf15e59caf6edc112945f0e8189046027bee522695f50cee0a73",
+      "bytes": 12071,
+      "characters": 4761,
+      "physical_lines": 51,
+      "topics": "Jammu Bahu, Mubarak Mandi, Katra, Patnitop/Sanasar; Pirotan marine park",
+      "review_notes": "Bahu age wording is corrupted as 3000 thousand years. Jammu-Patnitop distance differs from 122 km elsewhere; Pirotan narrative continues next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2901-2950-posn-name.txt",
+      "sha256": "9a94ca8613def9c9836c651ca8d246590f48ec56fb380a88ef2ed575d279f581",
+      "bytes": 11866,
+      "characters": 4658,
+      "physical_lines": 50,
+      "topics": "Pirotan wildlife, low tide, guide, precautions and food/water",
+      "review_notes": "Species names and biological explanations are imperfect source claims. Low tide/high tide explanation continues next file.",
+      "new_document_coverage_queries": 2
+    },
+    {
+      "source_file": "mor-2951-3000-posn-name.txt",
+      "sha256": "86a10ccc1dbaecb50db220a1ded4178476c06a2e086339bd0c3432f122fb7ff9",
+      "bytes": 11156,
+      "characters": 4390,
+      "physical_lines": 50,
+      "topics": "Pirotan high tide and departure; Udaipur palaces, food, crafts and transport",
+      "review_notes": "Pichola is inconsistently called river/lake; horse-ride operator city reference seems contaminated. Current hotels/flights need fresh verification.",
+      "new_document_coverage_queries": 2
+    }
+  ]
+}

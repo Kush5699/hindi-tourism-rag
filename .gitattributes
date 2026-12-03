@@ -1,0 +1,2 @@
+# Source manifests and manual boundaries are tied to exact corpus bytes.
+data/corpus/tourism_hindi/*.txt -text

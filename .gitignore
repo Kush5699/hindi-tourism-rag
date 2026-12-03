@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local experiment outputs and downloaded model/index artifacts
+results/**
+!results/.gitkeep
+models/
+cache/
+*.faiss
+*.sqlite

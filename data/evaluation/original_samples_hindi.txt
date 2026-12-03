@@ -1,0 +1,8 @@
+1. कोटमसर की प्राकृतिक गुफाओं के बारे में विवरण दो ?
+Hint: Answer can be found in mor-201-250-posn-name.txt
+
+2. पेरियार वन्यजीव अभ्यारण्य में कौनसे पशुओं का  वास है ?
+Hint: Answer can be found in mor-651-700-posn-name.txt
+
+3. किन्नौर के मुख्य बाजारों का विवरण दो और उनमे मिलने वाली वस्तुओं के बारे में बताओ ?
+Hint: Answer can be found in mor-1201-1250-posn-name.txt
